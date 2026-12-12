@@ -18,7 +18,6 @@
   color: var(--accent-color);
   background-color: var(--bg-color);
   background-image: var(--bg-gradient);
-  background-size: cover;
   background-attachment: fixed;
 }
 
@@ -97,7 +96,6 @@
   color: var(--bg-color);
   opacity: 0.5;
   mix-blend-mode: hard-light;
-  /* фоллбэк для браузеров без text-stroke */
   text-shadow:
     -1px 0 var(--label-stroke-color),
     0 1px var(--label-stroke-color),
@@ -178,7 +176,6 @@
   transform: translateX(0);
 }
 
-/* белый цвет + difference: на белом фоне текст чёрный, на чёрной шторке — белый */
 .button__text,
 .button__icon {
   position: relative;
